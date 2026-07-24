@@ -1,6 +1,9 @@
-import { profile, navItems } from '../data/content';
+kimport { profile, navItems } from '../data/content';
 
 export default function Sidebar({ activeSection, mobileOpen, onNavClick }) {
+  const githubUrl = profile.social.github || profile.social.GitHub;
+  const linkedinUrl = profile.social.linkedin || profile.social.Linkedin;
+
   return (
     <>
       <div
@@ -45,10 +48,10 @@ export default function Sidebar({ activeSection, mobileOpen, onNavClick }) {
 
         <div className="px-6 pt-[18px] border-t border-line mt-[14px]">
           <div className="flex gap-4 font-mono text-[0.72rem] text-text-dim">
-            <a href={profile.social.github} target="_blank" rel="noreferrer" className="hover:text-text">
+            <a href={githubUrl} target="_blank" rel="noreferrer" className="hover:text-text">
               GitHub
             </a>
-            <a href={profile.social.linkedin} target="_blank" rel="noreferrer" className="hover:text-text">
+            <a href={linkedinUrl} target="_blank" rel="noreferrer" className="hover:text-text">
               LinkedIn
             </a>
           </div>

@@ -93,7 +93,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="relative overflow-hidden rounded-t-[48px] bg-invert-bg px-6 py-6 text-invert-text md:px-12"
+      className="relative overflow-hidden rounded-t-[48px] bg-invert-bg px-6 pt-6 pb-24 text-invert-text md:px-12 md:py-6"
     >
       <div
         className="absolute inset-0 opacity-[0.08] pointer-events-none"
@@ -186,7 +186,7 @@ export default function Projects() {
         </button>
       </div>
 
-      <div className="mt-5 flex items-center justify-center gap-4 md:hidden">
+      <div className="relative z-30 mt-5 flex items-center justify-center gap-4 md:hidden">
         <button
           type="button"
           onClick={goToPrevious}

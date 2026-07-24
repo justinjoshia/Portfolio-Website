@@ -95,7 +95,9 @@ export default function Contact() {
   const titleRef = useReveal();
   const descRef = useReveal();
   const cardsRef = useReveal();
-  const email = profile.social.email || "banjarnahorjustin@gmail.com";
+  const email = profile.social.email || profile.social.Email || "banjarnahorjustin@gmail.com";
+  const githubUrl = profile.social.github || profile.social.GitHub;
+  const linkedinUrl = profile.social.linkedin || profile.social.Linkedin;
 
   const contacts = [
     {
@@ -108,7 +110,7 @@ export default function Contact() {
     {
       label: "LinkedIn",
       text: "Always open to a chat",
-      href: "https://linkedin.com/in/justin-joshia-banjarnahor",
+      href: linkedinUrl,
       icon: (
         <img
           src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
@@ -121,7 +123,7 @@ export default function Contact() {
     {
       label: "GitHub",
       text: "Peek at my code",
-      href: "https://github.com/justinjoshia",
+      href: githubUrl,
       icon: (
         <img
           src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
