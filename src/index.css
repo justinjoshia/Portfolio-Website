@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Fraunces';
+  src: local('Fraunces');
+}
+
+@theme {
+  --color-bg: #0b0b0c;
+  --color-surface: #131315;
+  --color-surface-2: #17171a;
+  --color-text: #f2f1ed;
+  --color-text-dim: #8c8b87;
+  --color-text-faint: #5a5a58;
+  --color-line: #26262a;
+  --color-invert-bg: #f2f1ed;
+  --color-invert-text: #0b0b0c;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+@keyframes role-swap {
+  0%, 42% { transform: translateY(0); }
+  50%, 92% { transform: translateY(-33.333%); }
+  100% { transform: translateY(-66.666%); }
+}
+@keyframes photo-one {
+  0%, 42% { opacity: 1; }
+  50%, 92% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes photo-two {
+  0%, 42% { opacity: 0; }
+  50%, 92% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.animate-blink { animation: blink 1s steps(1) infinite; }
+.animate-pulse-slow { animation: pulse 2.2s ease-in-out infinite; }
+.animate-role-swap { animation: role-swap 5s ease-in-out infinite; }
+.animate-photo-one { animation: photo-one 6s ease-in-out infinite; }
+.animate-photo-two { animation: photo-two 6s ease-in-out infinite; }
+
+.reveal {
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateY(42px) scale(0.98);
+  transition:
+    opacity 0.9s cubic-bezier(.16,1,.3,1),
+    filter 0.9s cubic-bezier(.16,1,.3,1),
+    transform 0.9s cubic-bezier(.16,1,.3,1);
+}
+.reveal.in {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateY(0);
+}
+
+@keyframes project-swipe-next {
+  from {
+    opacity: 0;
+    transform: translateX(72px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+@keyframes project-swipe-prev {
+  from {
+    opacity: 0;
+    transform: translateX(-72px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+.animate-project-next { animation: project-swipe-next 0.55s cubic-bezier(.16,1,.3,1); }
+.animate-project-prev { animation: project-swipe-prev 0.55s cubic-bezier(.16,1,.3,1); }
