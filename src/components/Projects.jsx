@@ -20,7 +20,7 @@ function ProjectPreview({ project }) {
         </div>
       )}
       <div className="absolute inset-0 flex items-center justify-center bg-black/0 opacity-0 transition-all duration-300 group-hover:bg-black/62 group-hover:opacity-100">
-        <div className="flex h-20 w-20 items-center justify-center rounded-full bg-white shadow-[0_22px_55px_rgba(0,0,0,0.28)] transition-transform duration-300 group-hover:scale-100 scale-90">
+        <div className="flex h-20 w-20 scale-90 items-center justify-center rounded-full bg-white shadow-[0_22px_55px_rgba(0,0,0,0.28)] transition-transform duration-300 group-hover:scale-100">
           <img
             src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
             alt="GitHub"
@@ -93,10 +93,10 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="relative overflow-hidden rounded-t-[48px] bg-invert-bg px-6 pt-6 pb-24 text-invert-text md:px-12 md:py-6"
+      className="relative overflow-hidden rounded-t-[48px] bg-invert-bg px-6 pt-6 pb-10 text-invert-text md:px-12 md:py-6"
     >
       <div
-        className="absolute inset-0 opacity-[0.08] pointer-events-none"
+        className="pointer-events-none absolute inset-0 opacity-[0.08]"
         style={{
           backgroundImage:
             'linear-gradient(#0b0b0c 1px, transparent 1px), linear-gradient(90deg, #0b0b0c 1px, transparent 1px)',
@@ -117,8 +117,28 @@ export default function Projects() {
           </p>
         </div>
 
-        <div className="mt-14 font-mono text-[1.2rem] font-semibold text-invert-text/56">
-          {projectNumber} / {projectTotal}
+        <div className="mt-14 flex items-center justify-center gap-3 md:justify-start">
+          <div className="font-mono text-[1.2rem] font-semibold text-invert-text/56">
+            {projectNumber} / {projectTotal}
+          </div>
+          <div className="flex items-center gap-2 md:hidden">
+            <button
+              type="button"
+              onClick={goToPrevious}
+              aria-label="Previous project"
+              className="h-10 w-10 rounded-full border border-invert-text/12 bg-white font-mono text-lg shadow-[0_10px_24px_rgba(11,11,12,0.08)]"
+            >
+              ‹
+            </button>
+            <button
+              type="button"
+              onClick={goToNext}
+              aria-label="Next project"
+              className="h-10 w-10 rounded-full border border-invert-text/12 bg-white font-mono text-lg shadow-[0_10px_24px_rgba(11,11,12,0.08)]"
+            >
+              ›
+            </button>
+          </div>
         </div>
       </div>
 
@@ -181,28 +201,6 @@ export default function Projects() {
           onClick={goToNext}
           aria-label="Next project"
           className="absolute right-5 top-1/2 hidden h-14 w-14 -translate-y-1/2 rounded-full border border-invert-text/12 bg-white font-mono text-2xl shadow-[0_10px_24px_rgba(11,11,12,0.08)] transition-transform hover:translate-x-1 md:block"
-        >
-          ›
-        </button>
-      </div>
-
-      <div className="relative z-30 mt-5 flex items-center justify-center gap-4 md:hidden">
-        <button
-          type="button"
-          onClick={goToPrevious}
-          aria-label="Previous project"
-          className="h-12 w-12 rounded-full border border-invert-text/12 bg-white font-mono text-xl"
-        >
-          ‹
-        </button>
-        <div className="font-mono text-[0.82rem] text-invert-text/50">
-          {activeIndex + 1} / {projects.length}
-        </div>
-        <button
-          type="button"
-          onClick={goToNext}
-          aria-label="Next project"
-          className="h-12 w-12 rounded-full border border-invert-text/12 bg-white font-mono text-xl"
         >
           ›
         </button>

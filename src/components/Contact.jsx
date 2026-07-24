@@ -95,7 +95,10 @@ export default function Contact() {
   const titleRef = useReveal();
   const descRef = useReveal();
   const cardsRef = useReveal();
-  const email = profile.social.email || profile.social.Email || "banjarnahorjustin@gmail.com";
+  const email =
+    profile.social.email ||
+    profile.social.Email ||
+    "banjarnahorjustin@gmail.com";
   const githubUrl = profile.social.github || profile.social.GitHub;
   const linkedinUrl = profile.social.linkedin || profile.social.Linkedin;
 
@@ -161,11 +164,7 @@ export default function Contact() {
           <div
             ref={headerRef}
             className="reveal mb-[18px] flex items-center justify-center gap-[10px] font-mono text-[0.75rem] uppercase tracking-[0.08em] text-invert-text/45"
-          >
-            <span className="h-px flex-1 bg-invert-text/12" />
-            05 · Contact
-            <span className="h-px flex-1 bg-invert-text/12" />
-          </div>
+          ></div>
 
           <h2
             ref={titleRef}
