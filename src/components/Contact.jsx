@@ -60,17 +60,17 @@ function ContactCard({ item }) {
         {!item.noArrow && <ArrowIcon />}
       </div>
       <div>
-        <div className="mb-5 text-[1.05rem] font-semibold text-invert-text/58">
+        <div className="mb-4 text-[0.95rem] font-semibold text-invert-text/58">
           {item.label}
         </div>
-        <div className="break-words text-[clamp(1.05rem,1.45vw,1.42rem)] font-semibold leading-tight text-invert-text">
+        <div className="break-words text-[clamp(0.9rem,1.12vw,1.08rem)] font-semibold leading-snug text-invert-text">
           {item.text}
         </div>
       </div>
     </>
   );
 
-  const className = `group flex min-h-[265px] flex-col justify-between rounded-lg border border-[#d8d6cf] bg-white px-8 py-9 transition-colors ${
+  const className = `group flex min-h-[230px] flex-col justify-between rounded-lg border border-[#d8d6cf] bg-white px-8 py-8 transition-colors ${
     isDisabled ? "cursor-not-allowed opacity-55" : "hover:bg-[#eeeeea]"
   }`;
 
