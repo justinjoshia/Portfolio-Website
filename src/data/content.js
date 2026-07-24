@@ -202,14 +202,14 @@ export const experience = [
     role: "Mentor",
     org: "Pathfinder Youth Program",
     image: "/pathfinder-org.png",
-    desc: "Guided junior members in their personal development, facilitating group activities and providing ongoing feedback to help build confidence, communication, and teamwork skills.",
+    desc: "Guide junior members in their personal development, facilitate group activities, and provide ongoing feedback to help build confidence, communication, and teamwork skills.",
   },
   {
     date: "Feb 2026 - Present",
     role: "Active Member",
     org: "KSM Multimedia - Web Development Division",
     image: "/ksm-multimedia.png",
-    desc: "Took part in weekly sessions to learn full-stack web development, from front-end to back-end, and collaborated with peers to design, build, and deliver a final group web project.",
+    desc: "Take part in weekly sessions to learn full-stack web development, from front-end to back-end, and collaborate with peers to design, build, and deliver a final group web project.",
   },
 ];
 

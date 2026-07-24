@@ -52,6 +52,9 @@ function DownloadIcon() {
 
 function ContactCard({ item }) {
   const isDisabled = item.disabled;
+  const textClassName = item.compact
+    ? "whitespace-normal break-all text-[0.82rem] font-semibold leading-snug text-invert-text sm:whitespace-nowrap sm:break-normal xl:text-[0.88rem]"
+    : "break-words text-[clamp(0.9rem,1.12vw,1.08rem)] font-semibold leading-snug text-invert-text";
 
   const content = (
     <>
@@ -63,14 +66,12 @@ function ContactCard({ item }) {
         <div className="mb-4 text-[0.95rem] font-semibold text-invert-text/58">
           {item.label}
         </div>
-        <div className="break-words text-[clamp(0.9rem,1.12vw,1.08rem)] font-semibold leading-snug text-invert-text">
-          {item.text}
-        </div>
+        <div className={textClassName}>{item.text}</div>
       </div>
     </>
   );
 
-  const className = `group flex min-h-[230px] flex-col justify-between rounded-lg border border-[#d8d6cf] bg-white px-8 py-8 transition-colors ${
+  const className = `group flex min-h-[230px] flex-col justify-between rounded-lg border border-[#d8d6cf] bg-white px-6 py-8 transition-colors xl:px-8 ${
     isDisabled ? "cursor-not-allowed opacity-55" : "hover:bg-[#eeeeea]"
   }`;
 
@@ -109,6 +110,7 @@ export default function Contact() {
       href: `mailto:${email}`,
       icon: <MailIcon />,
       noArrow: true,
+      compact: true,
     },
     {
       label: "LinkedIn",

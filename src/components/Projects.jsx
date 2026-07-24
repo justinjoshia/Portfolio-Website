@@ -132,7 +132,7 @@ export default function Projects() {
             Things I've worked on
           </h2>
           <p className="mx-auto mt-4 max-w-[34rem] text-[clamp(0.86rem,3.4vw,1.35rem)] leading-relaxed text-invert-text/56 md:mt-6">
-            A mix of ideas I started, projects I shaped, and products I helped build.
+            A collection of ideas turned into working code, one project at a time.
           </p>
         </div>
 

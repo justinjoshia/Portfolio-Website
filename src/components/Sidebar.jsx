@@ -16,12 +16,12 @@ export default function Sidebar({ activeSection, mobileOpen, onNavClick }) {
       />
       <nav
         className={`
-          fixed left-4 top-[70px] bottom-[50px] w-[260px] flex flex-col bg-surface border border-line
-          rounded-lg pt-7 pb-5 z-50 shadow-2xl transition-all duration-200
+          fixed left-4 top-[70px] bottom-[50px] w-[260px] flex min-h-0 flex-col overflow-hidden bg-surface border border-line
+          rounded-lg pt-7 z-50 shadow-2xl transition-all duration-200
           ${mobileOpen ? "translate-x-0 opacity-100" : "-translate-x-[calc(100%+2rem)] opacity-0 pointer-events-none"}
         `}
       >
-        <div className="px-6 pb-[22px] border-b border-line mb-[18px]">
+        <div className="shrink-0 px-6 pb-[22px] border-b border-line mb-[18px]">
           <div className="font-display text-[1.15rem] font-semibold">
             {profile.name}
           </div>
@@ -30,7 +30,7 @@ export default function Sidebar({ activeSection, mobileOpen, onNavClick }) {
           </div>
         </div>
 
-        <ul className="flex-1 px-3 space-y-1">
+        <ul className="min-h-0 flex-1 overflow-y-auto px-3 space-y-1">
           {navItems.map((item) => (
             <li key={item.id}>
               <a
@@ -52,7 +52,7 @@ export default function Sidebar({ activeSection, mobileOpen, onNavClick }) {
           ))}
         </ul>
 
-        <div className="px-6 pt-[18px] border-t border-line mt-[14px]">
+        <div className="shrink-0 px-6 py-5 border-t border-line mt-[14px]">
           <div className="flex gap-4 font-mono text-[0.72rem] text-text-dim">
             <a
               href={githubUrl}

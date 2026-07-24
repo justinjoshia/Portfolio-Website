@@ -21,7 +21,7 @@ export default function About() {
       />
 
       <div className="relative z-10 max-w-[1120px] mx-auto">
-        <div className="font-mono text-[clamp(0.95rem,1.4vw,1.2rem)] text-invert-text/62 tracking-[0.22em] mb-6">
+        <div className="font-mono text-[clamp(1.2rem,2vw,1.65rem)] text-invert-text/62 tracking-[0.18em] mb-6">
           // about_me
         </div>
 
@@ -38,7 +38,7 @@ export default function About() {
             className="reveal justify-self-start lg:justify-self-end rotate-[-3deg] border border-invert-text/15 bg-[#d8d8d2] px-5 py-4 shadow-[8px_8px_0_rgba(11,11,12,0.14)]"
           >
             <div className="font-mono text-[0.78rem] leading-relaxed text-invert-text">
-              commit: "fixed the part I didn't understand yet"
+              git commit -m "fixed the part I didn't understand yet"
             </div>
           </div>
         </div>
